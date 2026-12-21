@@ -1,0 +1,8 @@
+# Scan output directories and archives
+output*/
+output_*/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
